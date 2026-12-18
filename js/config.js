@@ -13,9 +13,9 @@
 window.PORTFOLIO_CONFIG = {
   name: "Vedant",
   contactEmail: "vedantkhatpedit@gmail.com",
-  phone: "",            // e.g. "+919876543210". Powers the floating CALL button. Leave "" to make it scroll to Contact.
-  showreelUrl: "",
-  showreelPoster: "",
+  phone: "+917058799865",            // e.g. "+919876543210". Powers the floating CALL button. Leave "" to make it scroll to Contact.
+  showreelUrl: "https://www.youtube.com/watch?v=2kVduj1EO1M",
+  showreelPoster: "assets/images/showreel.png",
   supabaseUrl: "",
   supabasePublishableKey: ""
 };
