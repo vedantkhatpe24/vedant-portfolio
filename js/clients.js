@@ -9,26 +9,26 @@
 window.PORTFOLIO_CLIENTS = [
   {
     demo: true,
-    name: "Aarav Kulkarni",
-    channel: "Aarav Explains",
-    role: "Tech YouTuber, Pune",
-    photo: "assets/clients/demo-1.svg",
+    name: "Prem Sharma",
+    channel: "Seedha Sawaal Bhaarat",
+    role: "News & Media, Pune",
+    photo: "assets/clients/demo1.png",
     quote: "Vedant turned my messy footage into a story people actually finish. And the edit came back faster than I expected."
   },
   {
     demo: true,
-    name: "Sneha Joshi",
-    channel: "Sneha Fits",
-    role: "Fitness creator, Pune",
-    photo: "assets/clients/demo-2.svg",
-    quote: "My reels look sharper and the delivery is quick. I send the footage in the evening and it is ready next day."
+    name: "Pankaj B",
+    channel: "Panulhas film company",
+    role: "Podcaster",
+    photo: "assets/clients/demo2.png",
+    quote: "Great storytelling sense. He cut a long podcast into a tight episode and a few shorts, and nothing was late."
   },
   {
     demo: true,
-    name: "Rohan Deshmukh",
-    channel: "The Rohan Podcast",
-    role: "Podcast host, Maharashtra",
-    photo: "assets/clients/demo-3.svg",
-    quote: "Great storytelling sense. He cut a long podcast into a tight episode and a few shorts, and nothing was late."
+    name: "Pin Clips",
+    channel: "Pin Clips India",
+    role: "Clipping Agency, Pune",
+    photo: "assets/clients/demo3.jpeg",
+    quote: "Our reels look sharper and the delivery is quick. I send the footage in the evening and it is ready next day."
   }
 ];
